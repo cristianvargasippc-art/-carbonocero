@@ -1,0 +1,47 @@
+{
+  "_nota": "Datos de referencia para la demo. Tipos de cambio aproximados (dic-2026, referenciales) usados solo si el presupuesto no trae precios. Las normas son referencias a validar por un especialista local; ASTM se usa como respaldo regional.",
+  "default": {
+    "norms": {
+      "cemento_adicionado": "ASTM C595 / ASTM C1157 (cementos adicionados y de desempeño)",
+      "concreto_adicionado": "ACI 318 / ASTM C94 (concreto premezclado) con cemento ASTM C595",
+      "acero_corrugado": "ASTM A615 / A706 (barras corrugadas) con Declaración Ambiental de Producto (EPD) ISO 14025",
+      "mamposteria": "ASTM C90 (unidades de mampostería de concreto)",
+      "aluminio": "EPD ISO 14025 / EN 15804 del proveedor"
+    },
+    "certifications": "LEED v4.1 (crédito MRc: Building Life-Cycle Impact Reduction) y EDGE (IFC) – reducción de energía incorporada en materiales"
+  },
+  "countries": {
+    "PE": { "name": "Perú", "currency": "PEN", "symbol": "S/", "usd_fx": 3.75, "decimal": ".", "cement_bag_kg": 42.5, "rebar_length_m": 9, "city": "Lima",
+      "norms": { "cemento_adicionado": "NTP 334.090 (cementos Portland adicionados, Tipo IP)", "acero_corrugado": "NTP 341.031 / ASTM A615 Grado 60", "mamposteria": "Norma E.070 Albañilería (RNE)", "concreto_adicionado": "Norma E.060 Concreto Armado (RNE) con cemento NTP 334.090" },
+      "programs": "Bono MiVivienda Sostenible / Código Técnico de Construcción Sostenible (EM.110)" },
+    "MX": { "name": "México", "currency": "MXN", "symbol": "$", "usd_fx": 18.5, "decimal": ".", "cement_bag_kg": 50, "rebar_length_m": 12, "city": "Monterrey",
+      "norms": { "cemento_adicionado": "NMX-C-414-ONNCCE (cementos hidráulicos, CPC/CPP)", "acero_corrugado": "NMX-B-506-CANACERO (varilla corrugada)" },
+      "programs": "Hipoteca Verde (INFONAVIT) / EDGE México" },
+    "CO": { "name": "Colombia", "currency": "COP", "symbol": "$", "usd_fx": 4000, "decimal": ",", "cement_bag_kg": 50, "rebar_length_m": 6, "city": "Bogotá",
+      "norms": { "cemento_adicionado": "NTC 121 (cemento hidráulico, especificación de desempeño)", "acero_corrugado": "NTC 2289 (barras corrugadas para refuerzo)" },
+      "programs": "Resolución 0549 de 2015 (construcción sostenible) / CASA Colombia / EDGE" },
+    "CL": { "name": "Chile", "currency": "CLP", "symbol": "$", "usd_fx": 950, "decimal": ",", "cement_bag_kg": 25, "rebar_length_m": 12, "city": "Santiago",
+      "norms": { "cemento_adicionado": "NCh 148 (cemento, clasificación puzolánico/siderúrgico)", "acero_corrugado": "NCh 204 (barras laminadas en caliente para hormigón)", "concreto_adicionado": "NCh 170 (hormigón) con cemento puzolánico NCh 148" },
+      "programs": "Certificación Edificio Sustentable (CES) / CVS" },
+    "AR": { "name": "Argentina", "currency": "ARS", "symbol": "$", "usd_fx": 1400, "decimal": ",", "cement_bag_kg": 50, "rebar_length_m": 12, "city": "Buenos Aires",
+      "norms": { "cemento_adicionado": "IRAM 50000 (cementos de uso general, CPP/CPC)", "acero_corrugado": "IRAM-IAS U500-528 (barras de acero conformadas)" },
+      "programs": "LEED / EDGE Argentina" },
+    "EC": { "name": "Ecuador", "currency": "USD", "symbol": "$", "usd_fx": 1, "decimal": ",", "cement_bag_kg": 50, "rebar_length_m": 12, "city": "Quito",
+      "norms": { "cemento_adicionado": "NTE INEN 490 (cementos hidráulicos compuestos)", "acero_corrugado": "NTE INEN 2167 (varillas con resaltes)" },
+      "programs": "Norma Ecuatoriana de la Construcción NEC-HS-EE / EDGE" },
+    "BO": { "name": "Bolivia", "currency": "BOB", "symbol": "Bs", "usd_fx": 6.96, "decimal": ",", "cement_bag_kg": 50, "rebar_length_m": 12, "city": "La Paz",
+      "norms": { "cemento_adicionado": "NB 011 (cementos, definiciones y requisitos)" }, "programs": "EDGE / LEED" },
+    "DO": { "name": "República Dominicana", "currency": "DOP", "symbol": "RD$", "usd_fx": 62, "decimal": ".", "cement_bag_kg": 42.5, "rebar_length_m": 6, "city": "Santo Domingo",
+      "norms": {}, "programs": "EDGE / LEED (financiamiento verde bancario)" },
+    "PA": { "name": "Panamá", "currency": "USD", "symbol": "B/.", "usd_fx": 1, "decimal": ".", "cement_bag_kg": 42.5, "rebar_length_m": 9, "city": "Ciudad de Panamá",
+      "norms": {}, "programs": "Guía de Construcción Sostenible de Panamá / EDGE / LEED" },
+    "GT": { "name": "Guatemala", "currency": "GTQ", "symbol": "Q", "usd_fx": 7.7, "decimal": ".", "cement_bag_kg": 42.5, "rebar_length_m": 6, "city": "Ciudad de Guatemala",
+      "norms": {}, "programs": "EDGE / LEED" },
+    "CR": { "name": "Costa Rica", "currency": "CRC", "symbol": "₡", "usd_fx": 505, "decimal": ",", "cement_bag_kg": 50, "rebar_length_m": 6, "city": "San José",
+      "norms": {}, "programs": "RESET (INTECO) / EDGE / LEED" },
+    "UY": { "name": "Uruguay", "currency": "UYU", "symbol": "$", "usd_fx": 40, "decimal": ",", "cement_bag_kg": 25, "rebar_length_m": 12, "city": "Montevideo",
+      "norms": {}, "programs": "EDGE / LEED" },
+    "PY": { "name": "Paraguay", "currency": "PYG", "symbol": "₲", "usd_fx": 7800, "decimal": ",", "cement_bag_kg": 50, "rebar_length_m": 12, "city": "Asunción",
+      "norms": {}, "programs": "EDGE / LEED" }
+  }
+}
